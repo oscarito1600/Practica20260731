@@ -1,0 +1,10 @@
+$kind: http-request
+name: Test Notas middleware sin autorización
+url: http://localhost:3000/notas
+method: POST
+headers:
+  x-user-role: Alumno
+body:
+  type: json
+  content: "{\r\n    \"nota\" :10\r\n}"
+order: 1357

@@ -1,0 +1,10 @@
+$kind: http-request
+name: Test Notas middleware
+url: http://localhost:3000/notas
+method: POST
+headers:
+  x-user-role: Profesor
+body:
+  type: json
+  content: "{\r\n    \"nota\" :10\r\n}"
+order: 2000

@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: f6848292-983d-4448-8e3b-03320e052790
+
+dependencies:
+  collections:
+    57002513-feb6f179-4693-4d93-9339-9ad582e655bc:
+      name: Practica20260730
+      path: ../postman/.dependencies/collections/Practica20260730
+
+localResources:
+  specs:
+    - ../C:/Users/Oscar/Downloads/Practica20260731/package.json
